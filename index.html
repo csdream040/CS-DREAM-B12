@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CS DREAM Home Page</title>
+    <style>
+        body { font-family: Arial, sans-serif; }
+        nav { background-color: #333; }
+        nav ul { list-style-type: none; padding: 0; }
+        nav ul li { display: inline; }
+        nav ul li a { color: white; padding: 14px 20px; text-decoration: none; }
+        nav ul li a:hover { background-color: #111; }
+        .submenu { display: none; position: absolute; background-color: #333; }
+        nav ul li:hover .submenu { display: block; }
+        nav ul li .submenu li { display: block; }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Hack Tricks</a>
+                <ul class="submenu">
+                    <li><a href="#">Computer Hacking</a></li>
+                    <li><a href="#">Telephone Hacking</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Coding</a>
+                <ul class="submenu">
+                    <li><a href="#">HTML</a></li>
+                    <li><a href="#">CSS</a></li>
+                    <li><a href="#">C++</a></li>
+                    <li><a href="#">Java</a></li>
+                </ul>
+            </li>
+            <li><a href="#">News</a>
+                <ul class="submenu">
+                    <li><a href="#">School News</a></li>
+                    <li><a href="#">Entertainment News</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
